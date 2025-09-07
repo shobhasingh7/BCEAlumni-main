@@ -1,0 +1,76 @@
+#eventList {
+    height: 250px;
+    width: 100%;
+    margin: 2rem auto;
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: var(--var-white);
+    border: 1px solid var(--var-primary-red);
+    box-shadow: 1px 1px .3rem var(--var-primary-red);
+    display: flex;
+    gap: 3rem;
+    justify-content: flex-start;
+    position: relative;
+    transition: all .5s ease-in;
+}
+
+#eventList:hover .viewMore button,
+#eventList:hover .eventBanner img{
+    transform: scale(1.05);
+    transition: all .5s ease-in-out;
+}
+
+#eventList:hover{
+    transform: scale(0.99);
+    box-shadow: 2px 2px .5rem var(--var-primary-red);
+    transition: all .5s ease-in-out;
+}
+
+/* Event Banner */
+.eventBanner {
+    width: 30%;
+    height: 100%;
+}
+
+.eventBanner img {
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    transition: all .5s ease-in-out;
+}
+
+/* Event Details */
+.eventDetails {
+    margin: 2rem auto;
+    width: 70%;
+}
+
+.eventCategory::before {
+    content: '*';
+    color: var(--var-primary-red);
+}
+
+.eventDescription{
+    width: 85%;
+    padding: 0 1rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-wrap: balance;
+}
+
+.info{
+    width: 80%;
+}
+
+.viewMore{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 2rem;
+}
+
+.viewMore button {
+    transform: scale(0);
+}
